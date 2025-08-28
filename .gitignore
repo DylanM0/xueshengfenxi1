@@ -39,8 +39,9 @@ pdf/
 *.xls
 *.csv
 
-# Text files (계산방법 등)
+# Text files (계산방법 등) - requirements.txt는 제외
 *.txt
+!requirements.txt
 
 # macOS
 .DS_Store
